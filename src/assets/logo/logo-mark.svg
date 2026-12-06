@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Nora Rasheedi">
+  <defs>
+    <linearGradient id="nr-mark-grad" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B63CE"/>
+      <stop offset="1" stop-color="#3B8BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#nr-mark-grad)"/>
+  <path d="M17 26.5 32 13.5 47 26.5" stroke="#FFF8F2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 49c0 3.4 6.4 3.4 6.4 0 0-1.8-1.6-3-2.8-4.6V37.5H33.5l6.4-5.6-3.8 4.8H41l6.2-5.2" stroke="#FFF8F2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

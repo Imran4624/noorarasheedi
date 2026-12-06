@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "Nora Rasheedi | Plumbing, Electrical, Tile, Paint & Maintenance",
+    "description": "Home services in Saudi Arabia: plumbing, electrical work, tile and paint, and building maintenance. Call or WhatsApp Nora Rasheedi.",
+    "keywords": "Nora Rasheedi, plumbing Saudi Arabia, electrical services, tile and paint, building maintenance, سباكة, كهرباء, بلاط, دهان, صيانة مباني, نوره الرشيدي",
+    "ogAlt": "Nora Rasheedi home services — plumbing, electrical, tile, paint, and building maintenance"
+  },
+  "skip": "Skip to content",
+  "error": {
+    "section": "This section did not load. Call us and we will help directly."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "callNow": "Call Now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "language": "Language",
+    "switchToEnglish": "Switch to English",
+    "switchToArabic": "Switch to Arabic"
+  },
+  "hero": {
+    "badge": "Trusted local experts • CR {{cr}}",
+    "title": "Plumbing, electrical, tile, paint, and building care — done right.",
+    "subtitle": "A maintenance team for homes, villas, and buildings across Saudi Arabia. We fix the plumbing and the electrics, lay tile, paint the walls, and keep the building sound.",
+    "whatsapp": "WhatsApp Us",
+    "call": "Call",
+    "prefill": "Hello {{name}}, I would like to ask about your services.",
+    "photoAlt": "A bright modern villa with a pool, the kind of home Nora Rasheedi maintains",
+    "photoCaption": "Homes we look after",
+    "stats": {
+      "servicesValue": "4",
+      "services": "core services",
+      "responseValue": "Same day",
+      "response": "response time",
+      "daysValue": "7",
+      "days": "days a week"
+    }
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Four trades. One team at your door.",
+    "body": "Nora Rasheedi is a maintenance company. We send technicians to homes, villas, and buildings for plumbing, electrical work, tile and paint, and the upkeep that keeps a place sound. You get a clear price before anyone starts, and a warranty on the work we finish.",
+    "card": "We come to you",
+    "photo1Alt": "A finished white-tiled bathroom with a glass shower",
+    "photo2Alt": "A roller laying a fresh coat of blue paint",
+    "points": {
+      "plumbing": "Plumbing from a leak to a heater, a pump, or a tank",
+      "electrical": "Electrical work from the board to the lights and appliances",
+      "tile": "Tile and paint for floors, walls, kitchens, and bathrooms",
+      "care": "Building maintenance and periodic contracts"
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Four services. Finished properly.",
+    "subtitle": "Pick a service and open WhatsApp with a message ready to send. If you are not sure where the fault is, send a photo.",
+    "request": "Request this service",
+    "requestMessage": "Hello {{name}}, I would like to request: {{service}}.",
+    "items": {
+      "plumbing": {
+        "title": "Plumbing",
+        "summary": "Leaks, pipes, heaters, and drains — traced, repaired, and left dry.",
+        "photoAlt": "A chrome bath tap and handheld shower",
+        "photo2Alt": "A modern bathroom with a tub, shower, and wall-hung basin",
+        "points": [
+          "Leak detection and repair",
+          "Pipe installation and replacement",
+          "Water heater install and repair",
+          "Sinks, taps, and toilets",
+          "Drain unblocking",
+          "Water pumps and tanks"
+        ]
+      },
+      "electrical": {
+        "title": "Electrical services",
+        "summary": "From the distribution board to the last socket and the ceiling light. Safe wiring, plain fault-finding, and lighting that looks right.",
+        "photoAlt": "An electrician in a hard hat working at a wall-mounted electrical box",
+        "photo2Alt": "Warm hanging lights in a bright room",
+        "points": [
+          "Wiring and rewiring",
+          "Distribution boards and breakers",
+          "Sockets, switches, and fixtures",
+          "LED and lighting installation",
+          "Fault finding",
+          "AC and appliance electrical connections"
+        ]
+      },
+      "tile": {
+        "title": "Tile and paint services",
+        "summary": "Floors, walls, kitchens, and bathrooms. New tile, fresh grout, and a clean coat of paint.",
+        "photoAlt": "A bright bathroom finished in white subway tile",
+        "photo2Alt": "A paint roller spreading a fresh blue coat on a white wall",
+        "points": [
+          "Floor and wall tiling",
+          "Grouting and regrouting",
+          "Interior painting",
+          "Exterior painting",
+          "Wall preparation and plaster repair",
+          "Kitchen and bathroom tile work"
+        ]
+      },
+      "maintenance": {
+        "title": "Building maintenance",
+        "summary": "The jobs that keep a home, villa, or building sound. A one-off repair, or a contract that comes back on schedule.",
+        "photoAlt": "A modern home at dusk, lit from inside",
+        "photo2Alt": "A bright open living room and kitchen in a maintained home",
+        "points": [
+          "AC maintenance",
+          "Door, lock, and fixture repair",
+          "Waterproofing and leak sealing",
+          "General repairs and finishing",
+          "Ceiling and fixture work",
+          "Periodic contracts for homes, villas, and buildings"
+        ]
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Why us",
+    "title": "Straight work, from the first message to the last coat.",
+    "subtitle": "A crew that shows up, explains the job, and finishes it.",
+    "items": {
+      "fast": {
+        "title": "Fast response",
+        "body": "Message us during opening hours and we aim to reach you the same day."
+      },
+      "certified": {
+        "title": "Skilled technicians",
+        "body": "The people who come out do this for a living: plumbing, electrical, tile, paint, and building work."
+      },
+      "genuine": {
+        "title": "Proper materials",
+        "body": "We tell you what will be used before we start. No mystery substitutes."
+      },
+      "pricing": {
+        "title": "Fair pricing",
+        "body": "You hear the number before we start. The quote is the agreement, not a surprise at the end."
+      },
+      "support": {
+        "title": "7-day support",
+        "body": "Saturday through Thursday from the morning, and Friday from late afternoon until 11 at night."
+      },
+      "warranty": {
+        "title": "Warranty on work",
+        "body": "If something we fitted or fixed is not right, we come back and make it right."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Four steps. No runaround.",
+    "subtitle": "From the first message to the warranty.",
+    "steps": {
+      "s1": {
+        "title": "Message us on WhatsApp",
+        "body": "Send a photo of the problem, or describe it. We reply during opening hours."
+      },
+      "s2": {
+        "title": "We diagnose and quote",
+        "body": "We tell you what is wrong, what it needs, and what it costs before a tool comes out."
+      },
+      "s3": {
+        "title": "A technician fixes it",
+        "body": "They come to your home, villa, or building and do the work."
+      },
+      "s4": {
+        "title": "Quality check and warranty",
+        "body": "We test the work with you, tidy the place, and stand behind it."
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "The work",
+    "title": "What the services look like.",
+    "subtitle": "Plumbing, electrical, tile and paint, and the buildings we look after.",
+    "open": "Open photo: {{label}}",
+    "close": "Close gallery",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "dialog": "Service photo gallery",
+    "counter": "{{current}} of {{total}}",
+    "images": {
+      "plumbing1": "Chrome bath fittings",
+      "plumbing2": "A finished bathroom with tub and basin",
+      "electrical1": "An electrician at a wall box",
+      "electrical2": "Warm lighting in a finished room",
+      "tile1": "White tiled bathroom",
+      "tile2": "A fresh coat of blue paint",
+      "maintenance1": "A modern home at dusk",
+      "maintenance2": "A bright living room and kitchen"
+    }
+  },
+  "testimonials": {
+    "eyebrow": "From the work",
+    "title": "What a visit sounds like",
+    "subtitle": "Short notes from homes and villas we have worked in.",
+    "prev": "Previous review",
+    "next": "Next review",
+    "dot": "Show review {{n}}",
+    "items": {
+      "t1": {
+        "quote": "They found the leak behind the kitchen wall the same day and did not leave a mess. The quote was the price I paid.",
+        "name": "Khalid",
+        "role": "Homeowner"
+      },
+      "t2": {
+        "quote": "New tile in the bathroom and a fresh coat on the walls. They booked it on WhatsApp and left the place tidy.",
+        "name": "Sara",
+        "role": "Villa"
+      },
+      "t3": {
+        "quote": "New breakers, a few sockets, and the hallway lights. They explained the fault, the price was fair, and the work was done neatly.",
+        "name": "Mohammed",
+        "role": "Villa owner"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Call or message us.",
+    "subtitle": "If you are not sure which service you need, send a photo and we will tell you.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "location": "Location",
+    "openMaps": "Open in Google Maps",
+    "hours": "Working hours",
+    "open": "Open now",
+    "closed": "Closed",
+    "mapTitle": "Map showing Nora Rasheedi",
+    "mapNote": "The pin is a search for the company. Use Google Maps for turn-by-turn directions.",
+    "paymentsLabel": "Pay for the work with",
+    "form": {
+      "name": "Name",
+      "phone": "Phone",
+      "service": "Service",
+      "message": "Message",
+      "namePlaceholder": "Your name",
+      "phonePlaceholder": "05xxxxxxxx",
+      "messagePlaceholder": "Describe the fault, or the work you need",
+      "servicePlaceholder": "Choose a service",
+      "submit": "Send via WhatsApp",
+      "success": "WhatsApp opened with your message ready to send.",
+      "fallback": "If WhatsApp did not open, use this link.",
+      "greeting": "Hello {{name}},",
+      "errors": {
+        "name": "Please enter your name.",
+        "phone": "Please enter a valid phone number.",
+        "service": "Please choose a service.",
+        "message": "Please write a message of at least 10 characters."
+      }
+    },
+    "services": {
+      "plumbing": "Plumbing",
+      "electrical": "Electrical services",
+      "tile": "Tile and paint",
+      "maintenance": "Building maintenance",
+      "other": "Something else"
+    }
+  },
+  "float": {
+    "whatsapp": "Chat with us",
+    "call": "Call",
+    "top": "Back to top"
+  },
+  "footer": {
+    "blurb": "A home-services company in Saudi Arabia. Plumbing, electrical, tile and paint, and building maintenance — technicians who do the job.",
+    "quick": "Quick links",
+    "services": "Services",
+    "contact": "Contact",
+    "why": "Why us",
+    "process": "How it works",
+    "rights": "© {{year}} {{name}}. All rights reserved.",
+    "cr": "CR: {{cr}}"
+  },
+  "payments": {
+    "mada": "mada",
+    "apple": "Apple Pay",
+    "samsung": "Samsung Pay",
+    "google": "Google Pay",
+    "cash": "Cash"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 72" fill="none" role="img" aria-label="Nora Rasheedi Plumbing and Electrical">
+  <defs>
+    <linearGradient id="nr-full-grad" x1="6" y1="6" x2="62" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B63CE"/>
+      <stop offset="1" stop-color="#3B8BFF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2 4)">
+    <rect width="64" height="64" rx="16" fill="url(#nr-full-grad)"/>
+    <path d="M17 26.5 32 13.5 47 26.5" stroke="#FFF8F2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 49c0 3.4 6.4 3.4 6.4 0 0-1.8-1.6-3-2.8-4.6V37.5H33.5l6.4-5.6-3.8 4.8H41l6.2-5.2" stroke="#FFF8F2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="82" y="38" fill="#0E2A4A" font-family="Cairo, Inter, sans-serif" font-size="26" font-weight="800" letter-spacing="1.4">NORA RASHEEDI</text>
+  <text x="82" y="58" fill="#5A6B7D" font-family="Cairo, Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">HOME SERVICES</text>
+</svg>
