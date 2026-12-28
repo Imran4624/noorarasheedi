@@ -11,28 +11,42 @@ function LogoMark({ tone, className }: { tone: Tone; className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={cn("h-11 w-11", className)} aria-hidden="true">
       <defs>
-        <linearGradient id={gradientId} x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#0B63CE" />
-          <stop offset="1" stopColor="#3B8BFF" />
+        <linearGradient id={gradientId} x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#0877E6" />
+          <stop offset="1" stopColor="#2F67D6" />
         </linearGradient>
       </defs>
       <rect width="64" height="64" rx="16" fill={light ? "#FFFFFF" : `url(#${gradientId})`} />
+      <circle cx="32" cy="32" r="23" stroke={light ? "#0B63CE" : "#FFFFFF"} strokeOpacity="0.16" strokeWidth="1.5" />
       <path
-        d="M17 26.5 32 13.5 47 26.5"
-        fill="none"
-        stroke={light ? "#0B1F38" : "#FFFFFF"}
-        strokeWidth="3.6"
+        d="M15.5 28.5 32 14.8 48.5 28.5"
+        stroke={light ? "#0B63CE" : "#FFFFFF"}
+        strokeWidth="3.4"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M22 49c0 3.4 6.4 3.4 6.4 0 0-1.8-1.6-3-2.8-4.6V37.5H33.5l6.4-5.6-3.8 4.8H41l6.2-5.2"
-        fill="none"
-        stroke={light ? "#0B1F38" : "#FFFFFF"}
-        strokeWidth="3.6"
+        d="M20.5 27.5V49.2H43.5V27.5"
+        stroke={light ? "#0B63CE" : "#FFFFFF"}
+        strokeWidth="3.4"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
+      <path d="M32 25.5V49" stroke={light ? "#0B63CE" : "#FFFFFF"} strokeWidth="3" strokeLinecap="round" />
+      <path
+        d="M24.5 49V40.2C24.5 37.2 27.1 34.7 30.1 34.7H33.9C36.9 34.7 39.5 37.2 39.5 40.2V49"
+        stroke={light ? "#0B63CE" : "#FFFFFF"}
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+      <path d="M27.2 45.5H36.8" stroke={light ? "#0877E6" : "#66B5FF"} strokeWidth="2.2" strokeLinecap="round" />
+      <path
+        d="M40.5 20.2 44.2 16.5M43.3 23 47 19.3"
+        stroke={light ? "#0877E6" : "#66B5FF"}
+        strokeWidth="2.4"
+        strokeLinecap="round"
+      />
+      <circle cx="44.6" cy="17" r="4.2" stroke={light ? "#0877E6" : "#66B5FF"} strokeWidth="2.2" />
     </svg>
   );
 }
